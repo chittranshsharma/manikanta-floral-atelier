@@ -1,0 +1,31 @@
+{
+  "name": "manikanta-atelier",
+  "private": true,
+  "version": "2.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "three": "latest",
+    "lucide-react": "latest",
+    "@fontsource/bodoni-moda": "latest",
+    "@fontsource/instrument-serif": "latest",
+    "@fontsource/italiana": "latest",
+    "@fontsource/dm-sans": "latest",
+    "@fontsource/cormorant-garamond": "latest",
+    "@fontsource/eb-garamond": "latest"
+  },
+  "devDependencies": {
+    "typescript": "latest",
+    "vite": "latest",
+    "@vitejs/plugin-react": "latest",
+    "@types/react": "latest",
+    "@types/react-dom": "latest",
+    "@types/three": "latest"
+  }
+}
